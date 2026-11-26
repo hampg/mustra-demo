@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elastic Surface · MUST_RA / DISPUTA</title>
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/style.css"><script type="module" src="../assets/elastic.js"></script></head>
+<body><a class="skip" href="#tartalom">Ugrás a tartalomra</a>
+<header class="top"><div class="top-inner wrap"><a class="brand" href="../2026-27/" aria-label="MUST_RA főoldal">MUST_RA<span>.</span></a>
+<nav aria-label="Főmenü"><a href="../2026-27/artworks/">Alkotások</a><a href="../2026-27/disputa/">DISPUTA</a><a href="../2026-27/program/">Program</a><a href="../2026-27/students/">Hallgatóknak</a></nav></div></header>
+<main id="tartalom"><section class="wrap page-lead"><p class="eyebrow">Jóváhagyásra · különálló interakciós próba</p><h1>Elastic Surface</h1><p class="lede">Mozgasd a mutatót a füzetlapon, majd hagyd kisimulni a felületet.</p></section>
+<section class="wrap lab-grid section"><div>
+<div id="surface" class="lab-surface"><div class="lab-flat" aria-hidden="true"><i></i><b></b><em></em></div><canvas id="elastic" aria-hidden="true"></canvas>
+<div class="lab-ink"><strong>MUST_RA</strong><div class="wordplay"><span>KÖTELEZŐ</span> <span class="rewrite"><s>KIÁLLÍTÁS</s><strong>KIÁLLÁS</strong></span></div></div></div>
+<p id="surface-status" class="time" role="status">Statikus nézet</p></div>
+<form id="surface-controls" class="lab-controls" hidden>
+<label for="mode">Számítási mód<select name="mode" id="mode"><option value="analytic">Analitikus</option><option value="field">Magasságmező · 256</option><option value="fine" selected>Visszafogott · 128</option></select></label>
+<label for="amplitude">Amplitúdó<output for="amplitude">12 px</output><input type="range" id="amplitude" name="amplitude" min="0" max="30" step="1" value="12" data-unit="px"></label><label for="radius">Hatósugár<output for="radius">112 px</output><input type="range" id="radius" name="radius" min="45" max="240" step="1" value="112" data-unit="px"></label><label for="relaxation">Felezési idő<output for="relaxation">0.3 s</output><input type="range" id="relaxation" name="relaxation" min="0.08" max="0.75" step="0.01" value="0.3" data-unit="s"></label><label for="diffusion">Diffúzió<output for="diffusion">0.25 </output><input type="range" id="diffusion" name="diffusion" min="0" max="1" step="0.01" value="0.25" data-unit=""></label><label for="light">Fény erőssége<output for="light">0.16 </output><input type="range" id="light" name="light" min="0" max="0.4" step="0.01" value="0.16" data-unit=""></label><label for="angle">Fény iránya<output for="angle">305 °</output><input type="range" id="angle" name="angle" min="0" max="359" step="1" value="305" data-unit="°"></label>
+<label for="direction">Deformáció iránya<select id="direction" name="direction"><option value="1">Kidomborodás</option><option value="-1">Benyomódás</option></select></label>
+<div class="actions"><button type="button" id="toggle-effect" class="button dark" aria-pressed="true">Effektus bekapcsolva</button><button type="reset" class="button line">Alaphelyzet</button></div>
+</form></section></main>
+<footer class="bottom"><div class="wrap footer-grid"><div><strong>MUST_RA / DISPUTA</strong><p>BME KOMMÉD BA · Kreatív kommunikáció</p></div>
+<div><a href="./">Elastic Surface · prototípus</a><a href="../archive/">Évfolyamarchívum</a></div><p>Jóváhagyási prototípus · szintetikus alkotások</p></div></footer>
+</body></html>
