@@ -49,9 +49,9 @@ h2 { font-size:clamp(1.15rem,2.4vw,1.8rem); }
 .anonymous-work .work-tooltip { position:absolute; z-index:2; left:0; top:calc(100% - .15rem); width:max-content; max-width:100%; padding:.35rem .55rem; background:var(--ink); color:var(--paper); border-radius:.25rem; opacity:0; visibility:hidden; pointer-events:none; }
 .anonymous-work:hover .work-tooltip,.anonymous-work:focus .work-tooltip { opacity:1; visibility:visible; }
 .anonymous-work:focus-visible { outline:2px solid var(--focus); outline-offset:2px; }
-.seats { display:flex; flex-wrap:wrap; gap:.3rem; list-style:none; padding:0; margin:.4rem 0 .2rem; }
-.seats li,.tables .seats li:nth-child(odd) { display:block; background:var(--panel); border:1px solid var(--line); padding:.15rem .4rem; border-radius:.25rem; font-size:.78rem; }
-.tables li .seats li { display:block; padding:.12rem .35rem; background:var(--paper); }
+.seats { display:grid; grid-template-columns:repeat(auto-fit,minmax(7.5rem,1fr)); gap:0 .8rem; max-width:32rem; list-style:none; padding:0; margin:.45rem 0 .3rem; }
+.seats li,.tables .seats li { display:block; background:transparent; border-top:1px solid var(--line); padding:.27rem 0; font-size:.9rem; }
+.tables .seats li:nth-child(odd) { background:transparent; }
 .information p { margin-bottom:.75rem; max-width:65ch; }
 .footer { margin-top:2rem; padding:1rem 0; border-top:1px solid var(--line); font-size:.9rem; }
 @media(max-width:720px) { .tiles { grid-template-columns:repeat(3,minmax(0,1fr)); } }
