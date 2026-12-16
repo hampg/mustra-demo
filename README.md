@@ -1,5 +1,5 @@
 # MUST_RA / DISPUTA
 
-[Megosztható webprototípus](https://hampg.github.io/mustra-demo/) · [Elastic Surface](https://hampg.github.io/mustra-demo/interaction-prototype/) · [Nyomtatási minták](https://hampg.github.io/mustra-demo/mintak/)
+[Nyilvános kiállítás](https://hampg.github.io/mustra-demo/) · [Program](https://hampg.github.io/mustra-demo/program/) · [Alkotások](https://hampg.github.io/mustra-demo/2026-27/artworks/)
 
-Jóváhagyási demó négy fiktív alkotással. A rendezvény dátuma és helyszíne egyeztetés alatt.
+BME KOMMÉD BA · Kreatív kommunikáció · 2026. december 18.
