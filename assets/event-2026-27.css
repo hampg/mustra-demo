@@ -41,6 +41,11 @@ h2 { font-size:clamp(1.15rem,2.4vw,1.8rem); }
 .tables li:nth-child(odd) { background:var(--panel); }
 .tables small { display:block; }
 .slot:target,.tables li:target,.slot:has(:target) { background:#e9edc9; }
+#d1,#d2 { --round-green:#e9edc9; --round-pink:#f9dadf; background:var(--round-base); }
+#d1 { --round-base:var(--round-green); --round-accent:var(--round-pink); }
+#d2 { --round-base:var(--round-pink); --round-accent:var(--round-green); }
+#d1 .tables > li:nth-child(odd),#d2 .tables > li:nth-child(odd) { background:var(--round-accent); }
+#d1 .tables > li:target,#d2 .tables > li:target { outline:2px solid var(--focus); outline-offset:-2px; }
 .room-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem; }
 .works { list-style:none; margin:.5rem 0 1rem; padding:0; }
 .works li { border-top:1px solid var(--line); }
